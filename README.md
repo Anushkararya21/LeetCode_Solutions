@@ -146,6 +146,7 @@
 | [0389-find-the-difference](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0389-find-the-difference) |
 | [0844-backspace-string-compare](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1021-remove-outermost-parentheses) |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2390-removing-stars-from-a-string) |
 ## Enumeration
 |  |
@@ -226,6 +227,7 @@
 | [0844-backspace-string-compare](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0844-backspace-string-compare) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2390-removing-stars-from-a-string) |
 | [3360-stone-removal-game](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/3360-stone-removal-game) |
 ## Stack
