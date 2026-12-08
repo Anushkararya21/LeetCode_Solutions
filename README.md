@@ -50,6 +50,7 @@
 | [0134-gas-station](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0134-gas-station) |
 | [0169-majority-element](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0189-rotate-array) |
+| [0456-132-pattern](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0739-daily-temperatures) |
@@ -129,6 +130,7 @@
 | [0069-sqrtx](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0069-sqrtx) |
 | [0278-first-bad-version](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0374-guess-number-higher-or-lower) |
+| [0456-132-pattern](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0456-132-pattern) |
 | [0633-sum-of-square-numbers](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0633-sum-of-square-numbers) |
 | [0875-koko-eating-bananas](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0875-koko-eating-bananas) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -234,6 +236,7 @@
 ## Stack
 |  |
 | ------- |
+| [0456-132-pattern](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0739-daily-temperatures) |
@@ -244,6 +247,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0456-132-pattern](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0739-daily-temperatures) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -263,4 +267,8 @@
 |  |
 | ------- |
 | [2073-time-needed-to-buy-tickets](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2073-time-needed-to-buy-tickets) |
+## Ordered Set
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0456-132-pattern) |
 <!---LeetCode Topics End-->
