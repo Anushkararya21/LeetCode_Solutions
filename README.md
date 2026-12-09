@@ -14,6 +14,7 @@
 | [0342-power-of-four](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0342-power-of-four) |
 | [0633-sum-of-square-numbers](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0633-sum-of-square-numbers) |
 | [0836-rectangle-overlap](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0836-rectangle-overlap) |
+| [1006-clumsy-factorial](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1006-clumsy-factorial) |
 | [1025-divisor-game](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1025-divisor-game) |
 | [1492-the-kth-factor-of-n](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1492-the-kth-factor-of-n) |
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
@@ -228,6 +229,7 @@
 | ------- |
 | [0682-baseball-game](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0844-backspace-string-compare) |
+| [1006-clumsy-factorial](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1006-clumsy-factorial) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -241,6 +243,7 @@
 | [0682-baseball-game](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0844-backspace-string-compare) |
+| [1006-clumsy-factorial](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1006-clumsy-factorial) |
 | [1021-remove-outermost-parentheses](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2390-removing-stars-from-a-string](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2390-removing-stars-from-a-string) |
