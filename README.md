@@ -19,6 +19,7 @@
 | [1492-the-kth-factor-of-n](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1492-the-kth-factor-of-n) |
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
 | [2396-strictly-palindromic-number](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2396-strictly-palindromic-number) |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3360-stone-removal-game](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/3360-stone-removal-game) |
 ## Two Pointers
 |  |
@@ -198,6 +199,7 @@
 |  |
 | ------- |
 | [1025-divisor-game](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1025-divisor-game) |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
 ## Impartial Game
 |  |
 | ------- |
@@ -234,6 +236,7 @@
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2390-removing-stars-from-a-string) |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3360-stone-removal-game](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/3360-stone-removal-game) |
 ## Stack
 |  |
