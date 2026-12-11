@@ -56,6 +56,7 @@
 | [0496-next-greater-element-i](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0739-daily-temperatures) |
+| [0860-lemonade-change](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0904-fruit-into-baskets) |
 | [1051-height-checker](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1051-height-checker) |
@@ -118,6 +119,7 @@
 | ------- |
 | [0055-jump-game](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0134-gas-station) |
+| [0860-lemonade-change](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0860-lemonade-change) |
 ## Memoization
 |  |
 | ------- |
