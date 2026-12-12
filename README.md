@@ -70,6 +70,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3903-smallest-stable-index-i](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/3903-smallest-stable-index-i) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -279,4 +280,8 @@
 |  |
 | ------- |
 | [0456-132-pattern](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0456-132-pattern) |
+## Prefix Sum
+|  |
+| ------- |
+| [3903-smallest-stable-index-i](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/3903-smallest-stable-index-i) |
 <!---LeetCode Topics End-->
