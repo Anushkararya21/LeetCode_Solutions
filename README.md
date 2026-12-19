@@ -68,6 +68,7 @@
 | [1550-three-consecutive-odds](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1550-three-consecutive-odds) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1748-sum-of-unique-elements](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1748-sum-of-unique-elements) |
+| [1800-maximum-ascending-subarray-sum](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1800-maximum-ascending-subarray-sum) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
