@@ -19,6 +19,7 @@
 | [1492-the-kth-factor-of-n](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1492-the-kth-factor-of-n) |
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
 | [2396-strictly-palindromic-number](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2396-strictly-palindromic-number) |
+| [2549-count-distinct-numbers-on-board](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2549-count-distinct-numbers-on-board) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3360-stone-removal-game](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/3360-stone-removal-game) |
 ## Two Pointers
@@ -71,6 +72,7 @@
 | [1800-maximum-ascending-subarray-sum](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1800-maximum-ascending-subarray-sum) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2549-count-distinct-numbers-on-board](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2549-count-distinct-numbers-on-board) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -97,6 +99,7 @@
 | [0496-next-greater-element-i](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0496-next-greater-element-i) |
 | [0904-fruit-into-baskets](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0904-fruit-into-baskets) |
 | [1748-sum-of-unique-elements](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1748-sum-of-unique-elements) |
+| [2549-count-distinct-numbers-on-board](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2549-count-distinct-numbers-on-board) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Divide and Conquer
 |  |
@@ -251,6 +254,7 @@
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2390-removing-stars-from-a-string) |
+| [2549-count-distinct-numbers-on-board](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2549-count-distinct-numbers-on-board) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3360-stone-removal-game](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/3360-stone-removal-game) |
 ## Stack
