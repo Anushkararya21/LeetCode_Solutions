@@ -22,6 +22,7 @@
 | [2549-count-distinct-numbers-on-board](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2549-count-distinct-numbers-on-board) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3360-stone-removal-game](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/3360-stone-removal-game) |
+| [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 ## Two Pointers
 |  |
 | ------- |
