@@ -71,6 +71,7 @@
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1748-sum-of-unique-elements](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1748-sum-of-unique-elements) |
 | [1800-maximum-ascending-subarray-sum](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1800-maximum-ascending-subarray-sum) |
+| [1901-find-a-peak-element-ii](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1901-find-a-peak-element-ii) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2549-count-distinct-numbers-on-board](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2549-count-distinct-numbers-on-board) |
@@ -151,6 +152,7 @@
 | [0633-sum-of-square-numbers](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0633-sum-of-square-numbers) |
 | [0875-koko-eating-bananas](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0875-koko-eating-bananas) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1901-find-a-peak-element-ii](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1901-find-a-peak-element-ii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Newton's Method
 |  |
@@ -304,4 +306,8 @@
 | ------- |
 | [3903-smallest-stable-index-i](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/3904-smallest-stable-index-ii) |
+## Matrix
+|  |
+| ------- |
+| [1901-find-a-peak-element-ii](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1901-find-a-peak-element-ii) |
 <!---LeetCode Topics End-->
