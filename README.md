@@ -101,6 +101,7 @@
 | [0496-next-greater-element-i](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0496-next-greater-element-i) |
 | [0904-fruit-into-baskets](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/0904-fruit-into-baskets) |
 | [1748-sum-of-unique-elements](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1748-sum-of-unique-elements) |
+| [2325-decode-the-message](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2325-decode-the-message) |
 | [2549-count-distinct-numbers-on-board](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2549-count-distinct-numbers-on-board) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Divide and Conquer
@@ -172,6 +173,7 @@
 | [1108-defanging-an-ip-address](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1108-defanging-an-ip-address) |
 | [1844-replace-all-digits-with-characters](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2325-decode-the-message](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2325-decode-the-message) |
 | [2390-removing-stars-from-a-string](https://github.com/Anushkararya21/LeetCode_Solutions/tree/master/2390-removing-stars-from-a-string) |
 ## Enumeration
 |  |
